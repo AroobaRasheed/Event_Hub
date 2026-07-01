@@ -1,0 +1,23 @@
+1579:              <span className="font-extrabold text-slate-900 dark:text-white text-sm md:text-base tracking-tight flex items-center gap-1.5">
+2483:            <h3 className="font-bold text-slate-900 dark:text-white text-sm mb-2">{resetCodeSent ? "Reset Your Password" : "Request Password Reset"}</h3>
+2710:                className={`py-2 px-4 rounded-lg text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 ${discoverViewMode === 'list' ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-sm' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:text-slate-100'}`}
+3268:                  <h2 className="font-bold text-slate-900 dark:text-white text-sm">Achievements & Participation Ledger</h2>
+3588:                                return <h4 key={pIdx} className="font-bold text-slate-900 dark:text-white mt-3 mb-1 text-xs">{para.replace('###', '').trim()}</h4>;
+3591:                                return <h5 key={pIdx} className="font-semibold text-slate-900 dark:text-white mt-2 mb-1 text-xs">{para.replace('####', '').trim()}</h5>;
+3594:                                return <p key={pIdx} className="font-bold text-slate-900 dark:text-white my-1">{para.replace(/\*\*/g, '').trim()}</p>;
+3712:                  <h3 className="font-black text-slate-900 dark:text-white text-base md:text-lg tracking-tight select-none">
+3735:                    <div key={dayLabel} className="py-1 text-slate-900 dark:text-white font-extrabold">{dayLabel}</div>
+3801:                              isToday ? 'bg-amber-500 text-white shadow-sm' : 'text-slate-900 dark:text-white'
+3871:                <div className="border-t border-slate-150 dark:border-slate-700 pt-4 flex flex-wrap gap-x-4 gap-y-2 text-[11px] font-black uppercase text-slate-900 dark:text-white bg-slate-50 dark:bg-slate-800 p-3 rounded-xl" id="calendar-color-legend">
+3890:                  <h3 className="font-extrabold text-slate-900 dark:text-white text-sm md:text-base mt-2 flex items-center gap-1.5">
+3979:                          <h4 className="font-extrabold text-slate-900 dark:text-white group-hover:text-emerald-700 transition-colors leading-snug text-sm">
+4052:                <h2 className="font-mono font-bold text-slate-900 dark:text-white text-sm">{ (user as OrganizerProfile).organizationName } Admin Console</h2>
+4207:                <h2 className="font-bold text-slate-900 dark:text-white text-sm leading-tight">{selectedEvent.title}</h2>
+4304:                <h2 className="font-extrabold text-slate-900 dark:text-white text-sm md:text-base mt-1">
+4340:                  <h1 className="text-xl font-bold text-slate-900 dark:text-white">EVENTHUB OFFICIAL ACADEMIC REPORT</h1>
+4807:              <h2 className="font-bold text-slate-900 dark:text-white text-sm">Academic Domains & Verification Dashboard</h2>
+4940:              <h2 className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-2">
+5110:                <h2 className="font-bold text-slate-900 dark:text-white text-sm">{user.fullName}</h2>
+6221:              <h3 className="font-bold text-slate-900 dark:text-white text-sm">{eventToEdit ? 'Modify Hosted Event Details' : 'Publish New HEC Campus Event Sequence'}</h3>
+6423:                <h3 className="font-bold text-slate-900 dark:text-white text-sm mt-0.5">Publish Achievements: {resultsUploadEvent.title}</h3>
+6545:                <h5 className="font-extrabold text-slate-900 dark:text-white text-xs mt-1.5">{currentGuide.title}</h5>

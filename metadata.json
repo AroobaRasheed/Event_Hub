@@ -1,0 +1,6 @@
+{
+  "name": "University Event Aggregator",
+  "description": "A comprehensive role-based platform for students, organizers, and admins to browse, register, manage, and verify university events and achievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
